@@ -1,0 +1,34 @@
+# data, results and trained models are distributed separately (Zenodo), never in git
+data/
+results/
+artifacts/
+*.h5ad
+*.h5mu
+*.pt
+*.pkl
+*.npz
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# notebooks / OS / editors
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+.idea/
+
+# R
+.Rhistory
+.RData
+
+# tutorials kept local, not public
+docs/tutorials/01_tonsil_two_sections.ipynb
+docs/tutorials/tutorial_output/tonsil_two_sections/

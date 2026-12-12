@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "interlace"
+version = "0.1.0"
+description = "Joint module discovery across spatial multilayer feature graphs with signed cross-layer alignment"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Chang Lu" }]
+keywords = ["spatial transcriptomics", "immune repertoire", "multilayer graphs", "optimal transport"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = [
+    "numpy",
+    "scipy",
+    "pandas",
+    "torch>=2.0",
+    "scikit-learn",
+    "statsmodels",
+    "matplotlib",
+    "seaborn",
+    "networkx",
+    "anndata",
+    "mudata",
+    "scanpy",
+]
+
+[project.optional-dependencies]
+plot = ["PyComplexHeatmap", "umap-learn"]
+msi = ["rdkit"]
+enrichment = ["gprofiler-official"]
+dev = ["pytest", "ruff", "pre-commit", "nbstripout"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+src = ["src"]
